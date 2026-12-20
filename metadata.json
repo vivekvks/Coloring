@@ -1,0 +1,6 @@
+{
+  "name": "ColorJoy Adventures",
+  "description": "A magical 3D cartoon coloring adventure game featuring Leo the Lion across Animals, Dinosaurs, Ocean, and Fantasy worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
